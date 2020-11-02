@@ -13,6 +13,7 @@ Alien.js is a lightweight web framework inspired by Active Theory’s class stru
 
 ### r20:
 
+* Improved reflections
 * [UIL](https://github.com/lo-th/uil)
 
 ### r21:
