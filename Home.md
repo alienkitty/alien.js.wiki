@@ -10,15 +10,15 @@ Alien.js is a lightweight web framework inspired by Active Theory’s class stru
 ### r19:
 
 * Examples
+* [UIL](https://github.com/lo-th/uil)
 
 ### r20:
 
 * Baked occlusion example
 * Texture projection example
+* Subsurface scattering example
 * Improved reflections
 * Terrain examples
-* Subsurface scattering example
-* [UIL](https://github.com/lo-th/uil)
 
 ### r21:
 
