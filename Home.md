@@ -7,6 +7,11 @@ Alien.js is a lightweight web framework inspired by Active Theory’s class stru
 
 ## Roadmap
 
+### Pending Safari support:
+
+* [Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)
+* [WebGL 2](https://caniuse.com/webgl2)
+
 ### r19:
 
 * Examples
