@@ -420,4 +420,3 @@ function loop(time, delta, frame) {
 * [gsap.ticker](https://greensock.com/docs/v3/GSAP/gsap.ticker)
 * [gsap.updateRoot()](https://greensock.com/docs/v3/GSAP/gsap.updateRoot())
 * [Easing Functions Cheat Sheet](https://easings.net/)
-* Inspired by [Active Theory](https://github.com/activetheory)'s `tween` animation syntax.
