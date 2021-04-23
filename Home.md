@@ -1,10 +1,5 @@
 Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Single-page_application) websites with ES modules and [GSAP](https://greensock.com/).
 
-## Links
-
-* [Website](https://alien.js.org/)
-* [[Tween]]
-
 ## Roadmap
 
 ### Pending Safari support:
