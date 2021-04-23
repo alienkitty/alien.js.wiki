@@ -1,4 +1,4 @@
-Alien.js is a lightweight web framework inspired by Active Theory’s class structure and code style.
+Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Single-page_application) websites with ES modules and [GSAP](https://greensock.com/).
 
 ## Links
 
