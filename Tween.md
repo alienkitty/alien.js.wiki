@@ -2,7 +2,7 @@ Promises, milliseconds, common names for easing functions and simplified syntax.
 
 This ES module requires the peer dependency [gsap](https://github.com/greensock/GSAP).
 
-## Usage
+### Usage
 
 ```js
 import { tween } from './Tween.js';
@@ -142,7 +142,7 @@ delayedCall(300, () => {
 });
 ```
 
-## Exports
+### Exports
 
 ### getEase
 
@@ -409,7 +409,7 @@ function loop(time, delta, frame) {
 }
 ```
 
-## See also
+### See also
 
 * [GSAP Eases](https://greensock.com/docs/v3/Eases)
 * [gsap.set()](https://greensock.com/docs/v3/GSAP/gsap.set())

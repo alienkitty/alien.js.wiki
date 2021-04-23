@@ -1,6 +1,6 @@
 Example hierarchies and structures.
 
-## Class hierarchy
+### Class hierarchy
 
 ```
 Preloader
@@ -16,7 +16,7 @@ Preloader
                    '- Controllers -.
 ```
 
-## Project structure
+### Project structure
 
 ```
 public
@@ -178,7 +178,7 @@ src
 └── main.js
 ```
 
-## Code-splitting
+### Code-splitting
 
 ```
 public
@@ -191,7 +191,7 @@ public
         └── main.js (~700kb with three.js)
 ```
 
-## Multithreading
+### Multithreading
 
 ```
 App (main thread)

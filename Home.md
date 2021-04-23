@@ -1,18 +1,18 @@
 Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Single-page_application) websites with ES modules and [GSAP](https://greensock.com/).
 
-## Roadmap
+### Roadmap
 
-### Pending Safari support:
+#### Pending Safari support:
 
 * [Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)
 * [WebGL 2](https://caniuse.com/webgl2)
 
-### r19:
+#### r19:
 
 * ~Examples~
 * ~[UIL](https://github.com/lo-th/uil)~
 
-### r20:
+#### r20:
 
 * Baked occlusion example
 * Texture projection example
@@ -20,11 +20,11 @@ Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Si
 * Improved reflections
 * Terrain examples
 
-### r21:
+#### r21:
 
 * WebXR examples
 * Documentation
 
-## Changelog
+### Changelog
 
 * [Releases](https://github.com/pschroen/alien.js/releases)
