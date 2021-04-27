@@ -20,6 +20,7 @@ Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Si
 * Subsurface scattering example
 * Improved reflections
 * Terrain examples
+* [OGL](https://github.com/oframe/ogl) and [tween.js](https://github.com/tweenjs/tween.js) versions
 
 #### r21:
 
