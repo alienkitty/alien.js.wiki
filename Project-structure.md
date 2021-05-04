@@ -188,7 +188,7 @@ public
     └── js
         │
         ├── loader.js (~90kb with GSAP)
-        └── main.js (~700kb with three.js)
+        └── main.js (~490kb with three.js)
 ```
 
 ### Multithreading
