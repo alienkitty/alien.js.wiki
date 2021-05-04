@@ -160,6 +160,18 @@ console.log(getEase('easeOutElastic', { spring: 1, damping: 0.3 })); // elastic.
 console.log(getEase('easeOutBack', { amount: 1.7 })); // back.out(1.7)
 ```
 
+### parseEase
+
+Returns the easing function for the specified common name.
+
+See the [gsap.parseEase()](https://greensock.com/docs/v3/GSAP/gsap.parseEase()) documentation for usage examples.
+
+```js
+import { parseEase } from './Tween.js';
+
+fn = parseEase('easeOutQuad');
+```
+
 ### delayedCall
 
 Defers a function by the specified time.
@@ -412,6 +424,7 @@ function loop(time, delta, frame) {
 ### See also
 
 * [GSAP Eases](https://greensock.com/docs/v3/Eases)
+* [gsap.parseEase()](https://greensock.com/docs/v3/GSAP/gsap.parseEase())
 * [gsap.set()](https://greensock.com/docs/v3/GSAP/gsap.set())
 * [gsap.quickSetter()](https://greensock.com/docs/v3/GSAP/gsap.quickSetter())
 * [gsap.getProperty()](https://greensock.com/docs/v3/GSAP/gsap.getProperty())
