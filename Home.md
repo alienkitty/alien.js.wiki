@@ -15,6 +15,7 @@ Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Si
 #### r20:
 
 * SMAA
+* [CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example
 * Baked occlusion example
 * Texture projection example
 * Subsurface scattering example
