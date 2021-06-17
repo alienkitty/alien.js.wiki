@@ -4,16 +4,14 @@ Example hierarchies and structures.
 
 ```
 Preloader
-    \
-     '--- PreloaderView
-      \
-       '- App
-              \
-               '----- World ---.
-                \               \
-                 '--- Views -----.
-                  \               \
-                   '- Controllers -.
+│
+└── App
+    │
+    ├── WorldController
+    ├── CameraController
+    ├── SceneController
+    ├── InputManager
+    └── RenderManager
 ```
 
 ### Project structure
@@ -89,7 +87,6 @@ src
 │
 ├── lib
 │   │
-│   ├── CustomEase.js
 │   └── uil.module.js
 │
 ├── partials
@@ -140,6 +137,13 @@ src
 │   ├── FXAAPass.frag.js
 │   └── FXAAPass.vert.js
 │
+├── tween
+│   │
+│   ├── BezierEasing.js
+│   ├── Easing.js
+│   ├── Ticker.js
+│   └── Tween.js
+│
 ├── utils
 │   │
 │   ├── audio
@@ -166,7 +170,6 @@ src
 │   ├── LinkedList.js
 │   ├── ObjectPool.js
 │   ├── Thread.js
-│   ├── Tween.js
 │   └── Utils.js
 │
 ├── views
@@ -187,8 +190,8 @@ public
     │
     └── js
         │
-        ├── loader.js (~90kb with GSAP)
-        └── main.js (~490kb with three.js)
+        ├── loader.js (~25kb)
+        └── main.js (~605kb with three.js)
 ```
 
 ### Multithreading
