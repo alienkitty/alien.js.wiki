@@ -15,13 +15,13 @@ Alien.js is a design pattern for building [SPA](https://en.wikipedia.org/wiki/Si
 #### r20:
 
 * SMAA
-* [CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example
+* ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
 * Baked occlusion example
 * Texture projection example
 * Subsurface scattering example
 * Improved reflections
 * Terrain examples
-* [OGL](https://github.com/oframe/ogl) and [tween.js](https://github.com/tweenjs/tween.js) versions
+* [OGL](https://github.com/oframe/ogl) and ~[tween.js](https://github.com/tweenjs/tween.js)~ versions
 
 #### r21:
 
