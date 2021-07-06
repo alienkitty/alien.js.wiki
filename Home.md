@@ -17,14 +17,15 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * SMAA
 * ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
 * Baked occlusion example
-* Texture projection example
 * Subsurface scattering example
-* Improved reflections
-* Terrain examples
-* [OGL](https://github.com/oframe/ogl) and ~[tween.js](https://github.com/tweenjs/tween.js)~ versions
+* ~Improved reflections~
 
 #### r21:
 
+* Texture projection example
+* Improved reflections
+* Terrain examples
+* [OGL](https://github.com/oframe/ogl) version
 * WebXR examples
 * Documentation
 
