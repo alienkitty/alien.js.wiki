@@ -16,7 +16,7 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 
 * SMAA
 * ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
-* Baked occlusion example
+* ~Baked occlusion example~
 * Subsurface scattering example
 * ~Improved reflections~
 
