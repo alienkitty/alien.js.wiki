@@ -23,9 +23,10 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 #### r21:
 
 * Chromatic aberration with spectral texture
-* Texture projection example
+* Fresnel example
 * Improved reflections
 * Terrain examples
+* Texture projection example
 * [OGL](https://github.com/oframe/ogl) version
 
 #### r22:
