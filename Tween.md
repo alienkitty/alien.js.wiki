@@ -1,6 +1,6 @@
 Promises, milliseconds, common names for easing functions and simplified syntax.
 
-### Usage
+## Usage
 
 ```js
 import { tween } from './Tween.js';
@@ -140,7 +140,7 @@ delayedCall(300, () => {
 });
 ```
 
-### Exports
+## Exports
 
 ### delayedCall
 
@@ -282,7 +282,7 @@ tween(data, { value: 0.3 }, 1000, 'linear');
 clearTween(data);
 ```
 
-### See also
+## See also
 
 * [easing.js](https://github.com/danro/easing-js)
 * [TweenJS](https://github.com/CreateJS/TweenJS)
