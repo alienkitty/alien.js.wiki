@@ -2,17 +2,17 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 
 ### Roadmap
 
-#### Pending Safari support:
+#### Pending Safari support
 
 * ~[Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)~
 * [WebGL 2](https://caniuse.com/webgl2)
 
-#### r19:
+#### r19
 
 * ~Examples~
 * ~[UIL](https://github.com/lo-th/uil)~
 
-#### r20:
+#### r20
 
 * SMAA
 * ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
@@ -21,7 +21,7 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * ~Fresnel example~
 * ~Improved reflections~
 
-#### r21:
+#### r21
 
 * Chromatic aberration with spectral texture
 * Improved reflections
@@ -29,7 +29,7 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * Texture projection example
 * [OGL](https://github.com/oframe/ogl) version
 
-#### r22:
+#### r22
 
 * WebXR examples
 * Documentation
