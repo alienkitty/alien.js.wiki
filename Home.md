@@ -18,12 +18,12 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
 * ~Baked occlusion example~
 * ~Subsurface scattering example~
+* ~Fresnel example~
 * ~Improved reflections~
 
 #### r21:
 
 * Chromatic aberration with spectral texture
-* Fresnel example
 * Improved reflections
 * Terrain examples
 * Texture projection example
