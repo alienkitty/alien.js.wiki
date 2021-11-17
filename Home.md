@@ -19,6 +19,7 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * ~Subsurface scattering example~
 * ~Fresnel example~
 * ~Improved reflections~
+* Page transition example
 
 #### r21
 
