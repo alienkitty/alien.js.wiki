@@ -28,11 +28,11 @@ Alien.js is a design pattern for building [single-page applications](https://en.
 * Improved reflections
 * Terrain examples
 * Texture projection example
-* [OGL](https://github.com/oframe/ogl) version
+* WebXR examples
 
 #### r22
 
-* WebXR examples
+* [OGL](https://github.com/oframe/ogl) version
 * Documentation
 
 ### Changelog
