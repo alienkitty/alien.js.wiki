@@ -105,8 +105,6 @@ src
 │   │   ├── BufferGeometryLoader.js
 │   │   ├── BufferGeometryLoaderThread.js
 │   │   ├── EnvironmentTextureLoader.js
-│   │   ├── SphericalCubeTextureLoader.js
-│   │   ├── SpherizeTextureLoader.js
 │   │   ├── TextGeometryLoader.js
 │   │   ├── TextGeometryLoaderThread.js
 │   │   └── TextureLoader.js
@@ -157,8 +155,9 @@ src
 │   ├── world
 │   │   │
 │   │   ├── Flowmap.js
+│   │   ├── OimoPhysics.js
 │   │   ├── Reflector.js
-│   │   ├── SpherizeImage.js
+│   │   ├── SoftShadows.js
 │   │   ├── TextGeometry.js
 │   │   ├── Utils3D.js
 │   │   └── Wobble.js
