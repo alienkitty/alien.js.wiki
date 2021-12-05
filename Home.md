@@ -14,11 +14,13 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 
 #### r20
 
+* ~Implement pointer events~
+* ~Implement binary websockets~
+* ~Improved reflections~
 * ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
 * ~Baked occlusion example~
 * ~Subsurface scattering example~
 * ~Fresnel example~
-* ~Improved reflections~
 * Page transition example
 
 #### r21
