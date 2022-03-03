@@ -14,7 +14,7 @@ Preloader
     └── RenderManager
 ```
 
-### Project structure
+### Kitchen sink structure
 
 ```
 public
@@ -29,17 +29,23 @@ public
 │   │   │
 │   │   └── data.json
 │   │
+│   ├── fonts
+│   │
+│   ├── geometry
+│   │
 │   ├── images
 │   │
 │   ├── js
 │   │   │
-│   │   ├── loader.js
-│   │   ├── main.js
-│   │   └── uil.js
+│   │   ├── app.js
+│   │   └── loader.js
 │   │
 │   ├── meta
 │   │   │
+│   │   ├── favicon.svg
 │   │   └── share.png
+│   │
+│   ├── sounds
 │   │
 │   └── textures
 │
@@ -53,7 +59,10 @@ src
 │   ├── Config.js
 │   ├── Device.js
 │   ├── Events.js
-│   └── Global.js
+│   ├── Global.js
+│   ├── Layer.js
+│   ├── Styles.js
+│   └── Tests.js
 │
 ├── controllers
 │   │
@@ -61,12 +70,24 @@ src
 │   │   │
 │   │   └── AudioController.js
 │   │
+│   ├── display
+│   │   │
+│   │   └── DisplayController.js
+│   │
+│   ├── panel
+│   │   │
+│   │   └── PanelController.js
+│   │
+│   ├── scene
+│   │   │
+│   │   ├── SceneController.js
+│   │   └── ScenePhysicsController.js
+│   │
 │   ├── world
 │   │   │
 │   │   ├── CameraController.js
 │   │   ├── InputManager.js
 │   │   ├── RenderManager.js
-│   │   ├── SceneController.js
 │   │   └── WorldController.js
 │   │
 │   ├── App.js
@@ -77,26 +98,10 @@ src
 │   │
 │   ├── Data.js
 │   ├── Geo.js
-│   └── Socket.js
-│
-├── gui
-│   │
-│   ├── CameraUIL.js
-│   ├── RenderUIL.js
-│   └── WorldUIL.js
+│   ├── Socket.js
+│   └── SocketThread.js
 │
 ├── lib
-│   │
-│   └── uil.module.js
-│
-├── partials
-│   │
-│   ├── icons
-│   │   │
-│   │   ├── arrow.svg.js
-│   │   └── close.svg.js
-│   │
-│   └── Icons.js
 │
 ├── loaders
 │   │
@@ -152,10 +157,15 @@ src
 │   │   ├── WebAudio3D.js
 │   │   └── WebAudioParam.js
 │   │
+│   ├── physics
+│   │   │
+│   │   ├── OimoPhysics.js
+│   │   ├── OimoPhysicsBuffer.js
+│   │   └── OimoPhysicsController.js
+│   │
 │   ├── world
 │   │   │
 │   │   ├── Flowmap.js
-│   │   ├── OimoPhysics.js
 │   │   ├── Reflector.js
 │   │   ├── SoftShadows.js
 │   │   ├── TextGeometry.js
@@ -189,8 +199,8 @@ public
     │
     └── js
         │
-        ├── loader.js (~25kb)
-        └── main.js (~605kb with three.js)
+        ├── app.js (~622kb with three.js)
+        └── loader.js (~21kb)
 ```
 
 ### Multithreading
