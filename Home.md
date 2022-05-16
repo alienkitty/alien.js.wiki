@@ -26,7 +26,6 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 #### r21
 
 * SMAA
-* Chromatic aberration with spectral texture
 * Improved reflections
 * Terrain examples
 * Texture projection example
