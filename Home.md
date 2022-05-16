@@ -21,7 +21,7 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 * ~Baked occlusion example~
 * ~Subsurface scattering example~
 * ~Fresnel example~
-* Page transition example
+* ~Page transition example~
 
 #### r21
 
