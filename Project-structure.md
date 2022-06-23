@@ -199,8 +199,8 @@ public
     │
     └── js
         │
-        ├── app.js (~622kb with three.js)
-        └── loader.js (~21kb)
+        ├── app.js (~114 KB minzipped size with three.js)
+        └── loader.js (~8.1 KB minzipped size)
 ```
 
 ### Multithreading
