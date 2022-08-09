@@ -1,18 +1,4 @@
-Example hierarchies and structures.
-
-### Class hierarchy
-
-```
-Preloader
-│
-└── App
-    │
-    ├── WorldController
-    ├── CameraController
-    ├── SceneController
-    ├── InputManager
-    └── RenderManager
-```
+Example structures and hierarchies.
 
 ### Kitchen sink structure
 
