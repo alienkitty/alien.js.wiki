@@ -25,13 +25,21 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 
 #### r21
 
-* SMAA
 * ~Improved reflections~
+* ~Volumetric lighting example~
+* ~Lens flare example~
+* Revert to library
+
+#### r22
+
+* Readd transmission material
+* HDR bloom example
+* SMAA
 * Terrain examples
 * Texture projection example
 * WebXR examples
 
-#### r22
+#### r23
 
 * [OGL](https://github.com/oframe/ogl) version
 * Documentation
