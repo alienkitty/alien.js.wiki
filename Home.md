@@ -32,6 +32,7 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 
 #### r22
 
+* Improved reflections
 * Readd transmission material
 * HDR bloom example
 * SMAA
