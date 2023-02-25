@@ -3,13 +3,17 @@ Promises, milliseconds, common names for easing functions and simplified syntax.
 ## Usage
 
 ```js
-import { tween } from './Tween.js';
+import { ticker, tween } from './Tween.js';
+
+ticker.start();
 
 const data = {
     radius: 0
 };
 
-tween(data, { radius: 24, spring: 1.2, damping: 0.4 }, 1000, 'easeOutElastic');
+tween(data, { radius: 24, spring: 1.2, damping: 0.4 }, 1000, 'easeOutElastic', null, () => {
+    console.log(data.radius);
+});
 ```
 
 ### Converting from GSAP 3
