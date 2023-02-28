@@ -27,14 +27,15 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * ~Fresnel example~
 * ~Page transition example~
 
-#### r21
+#### v1.0
 
 * ~Improved reflections~
 * ~Volumetric lighting example~
 * ~Lens flare example~
 * ~Revert to library~
+* ~Semantic versioning~
 
-#### r22
+#### v1.1
 
 * Improved reflections
 * Readd transmission material
@@ -44,7 +45,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * Texture projection example
 * WebXR examples
 
-#### r23
+#### v1.2
 
 * [OGL](https://github.com/oframe/ogl) version
 * Documentation
