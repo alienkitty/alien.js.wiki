@@ -38,6 +38,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 #### v1.1
 
 * Improved reflections
+* Improved soft shadows
 * Readd transmission material
 * HDR bloom example
 * SMAA
