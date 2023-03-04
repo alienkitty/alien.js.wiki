@@ -42,6 +42,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * Readd transmission material
 * HDR bloom example
 * SMAA
+* Kawase blur material
 * Terrain examples
 * Texture projection example
 * WebXR examples
