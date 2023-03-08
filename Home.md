@@ -40,7 +40,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * Improved reflections
 * Improved soft shadows
 * Readd transmission material
-* HDR bloom example
+* ~HDR bloom example~
 * ~SMAA~
 * Kawase blur material
 * 3DLUT material
