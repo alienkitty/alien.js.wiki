@@ -10,6 +10,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 
 * ~[Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)~
 * ~[WebGL 2](https://caniuse.com/webgl2)~
+* [Import maps](https://caniuse.com/import-maps) (remove Rollup, no build step needed!)
 
 #### r19
 
