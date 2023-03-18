@@ -8,55 +8,55 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 
 #### Pending Safari support
 
-* ~[Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)~
-* ~[WebGL 2](https://caniuse.com/webgl2)~
-* [Import maps](https://caniuse.com/import-maps) (remove Rollup, no build step needed!)
+* [x] [Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)
+* [x] [WebGL 2](https://caniuse.com/webgl2)
+* [ ] [Import maps](https://caniuse.com/import-maps) (remove Rollup, no build step needed!)
 
 #### r19
 
-* ~Examples~
-* ~[UIL](https://github.com/lo-th/uil)~
+* [x] Examples
+* [x] [UIL](https://github.com/lo-th/uil)
 
 #### r20
 
-* ~Implement pointer events~
-* ~Implement binary websockets~
-* ~Improved reflections~
-* ~[CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example~
-* ~Baked occlusion example~
-* ~Subsurface scattering example~
-* ~Fresnel example~
-* ~Page transition example~
+* [x] Implement pointer events
+* [x] Implement binary WebSockets
+* [x] Improved reflections
+* [x] [CubeCamera](https://threejs.org/docs/#api/en/cameras/CubeCamera) example
+* [x] Baked occlusion example
+* [x] Subsurface scattering example
+* [x] Fresnel example
+* [x] Page transition example
 
 #### v1.0
 
-* ~Improved reflections~
-* ~Volumetric lighting example~
-* ~Lens flare example~
-* ~Revert to library~
-* ~Semantic versioning~
+* [x] Improved reflections
+* [x] Volumetric lighting example
+* [x] Lens flare example
+* [x] Revert to library
+* [x] Semantic versioning
 
 #### v1.1
 
-* Improved reflections
-* Improved soft shadows
-* ~Readd transmission material~
-* ~HDR bloom example~
-* ~SMAA~
-* Kawase blur material
-* 3DLUT material
-* Terrain examples
-* Texture projection example
-* WebXR examples
+* [ ] Improved reflections
+* [ ] Improved soft shadows
+* [x] Readd transmission material
+* [x] HDR bloom example
+* [x] SMAA
+* [ ] Kawase blur material
+* [ ] 3DLUT material
+* [ ] Terrain examples
+* [ ] Texture projection example
+* [ ] WebXR examples
 
 #### v1.2
 
-* Global illumination
-* TRAA
-* Improved motion blur
-* [OGL](https://github.com/oframe/ogl) version
-* Documentation
+* [ ] Global illumination
+* [ ] TRAA
+* [ ] Improved motion blur
+* [ ] [OGL](https://github.com/oframe/ogl) version
+* [ ] Documentation
 
 ### Changelog
 
-* [Releases](https://github.com/pschroen/alien.js/releases)
+* [Releases](https://github.com/alienkitty/alien.js/releases)
