@@ -56,6 +56,9 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * [ ] TRAA
 * [ ] Improved motion blur
 * [ ] Per-object motion blur material
+
+#### v1.3
+
 * [ ] [OGL](https://github.com/oframe/ogl) version
 * [ ] Documentation
 
