@@ -39,28 +39,34 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 
 #### v1.1
 
-* [ ] Improved reflections
-* [ ] Improved soft shadows
 * [x] Readd transmission material
 * [x] HDR bloom example
 * [x] SMAA
+
+#### v1.2
+
+* [ ] Improved reflections
+* [ ] Improved soft shadows
 * [ ] Kawase blur material
 * [ ] 3DLUT material
 * [ ] Terrain examples
 * [ ] Texture projection example
-* [ ] WebXR examples
 
-#### v1.2
+#### v1.3
 
 * [ ] Global illumination
 * [ ] TRAA
 * [ ] Improved motion blur
 * [ ] Per-object motion blur material
 
-#### v1.3
+#### v1.4
 
 * [ ] [OGL](https://github.com/oframe/ogl) version
 * [ ] Documentation
+
+#### v1.5
+
+* [ ] WebXR examples
 
 ### Changelog
 
