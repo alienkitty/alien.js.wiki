@@ -58,6 +58,7 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * [ ] TRAA
 * [ ] Improved motion blur
 * [ ] Per-object motion blur material
+* [ ] GPU picking
 
 #### v1.4
 
