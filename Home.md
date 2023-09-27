@@ -51,6 +51,9 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 * [ ] 3DLUT material
 * [ ] Terrain examples
 * [ ] Texture projection example
+* [ ] Transitioning between scenes example
+* [ ] Simplified InputManager example
+* [ ] Enter portals example
 
 #### v1.3
 
