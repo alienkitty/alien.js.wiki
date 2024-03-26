@@ -4,6 +4,57 @@ The post-processing workflow takes a more linear approach, so instead of abstrac
 
 *Note this design pattern intentionally does not use underscores or private fields, in favour of cleaner code.*
 
+### Class structure
+
+```js
+class Template {
+    constructor() {
+        // Property initializers
+
+        this.addListeners();
+        this.onResize();
+    }
+
+    addListeners() {
+        window.addEventListener('resize', this.onResize);
+    }
+
+    removeListeners() {
+        window.removeEventListener('resize', this.onResize);
+    }
+
+    // Event handlers
+
+    onResize = () => {
+    };
+
+    // Public methods
+
+    animateIn = () => {
+    };
+
+    animateOut = () => {
+    };
+
+    ready = async () => {
+    };
+
+    destroy = () => {
+        this.removeListeners();
+
+        // Dispose properties
+
+        // Render targets
+
+        // Materials
+
+        // Geometries
+
+        // Empty arrays
+    };
+}
+```
+
 ### Roadmap
 
 #### Pending Safari support
