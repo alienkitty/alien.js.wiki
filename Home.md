@@ -66,6 +66,10 @@ class Template {
 
 #### r19
 
+* [x] Add Wobble
+* [x] Add Flowmap
+* [x] Add Reflector
+* [x] Add Text
 * [x] Examples
 * [x] [UIL](https://github.com/lo-th/uil)
 
@@ -79,6 +83,7 @@ class Template {
 * [x] Subsurface scattering example
 * [x] Fresnel example
 * [x] Page transition example
+* [x] Add SoftShadows and example
 
 #### v1.0
 
