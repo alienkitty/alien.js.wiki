@@ -96,32 +96,36 @@ class Template {
 
 #### v1.2
 
+* [x] Removed transmission material
+* [x] Started [OGL](https://github.com/oframe/ogl) examples
+* [ ] Improved motion blur
+* [ ] Per-object motion blur material
+
+#### v1.3
+
 * [ ] Improved reflections
 * [ ] Improved soft shadows
 * [ ] Kawase blur material
-* [ ] 3DLUT material
 * [ ] Terrain examples
 * [ ] Texture projection example
 * [ ] Transitioning between scenes example
 * [ ] Simplified InputManager example
 * [ ] Enter portals example
 
-#### v1.3
-
-* [ ] Global illumination
-* [ ] TRAA
-* [ ] Improved motion blur
-* [ ] Per-object motion blur material
-* [ ] GPU picking
-
 #### v1.4
 
-* [ ] [OGL](https://github.com/oframe/ogl) version
-* [ ] Documentation
+* [ ] Global illumination
+* [ ] 3DLUT material
+* [ ] TRAA
+* [ ] GPU picking
 
 #### v1.5
 
 * [ ] WebXR examples
+
+#### v1.6
+
+* [ ] Documentation
 
 ### Changelog
 
