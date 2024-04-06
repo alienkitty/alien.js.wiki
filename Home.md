@@ -103,8 +103,8 @@ class Template {
 
 * [x] Removed transmission material
 * [x] Started [OGL](https://github.com/oframe/ogl) examples
-* [ ] Improved motion blur
-* [ ] Per-object motion blur material
+* [x] Improved motion blur
+* [x] Per-object motion blur material
 * [x] Add Fluid and examples
 
 #### v1.3
