@@ -17,15 +17,26 @@ class Template {
 
     addListeners() {
         window.addEventListener('resize', this.onResize);
+        // gsap.ticker.add(this.onUpdate);
+        ticker.add(this.onUpdate);
+        ticker.start();
     }
 
     removeListeners() {
         window.removeEventListener('resize', this.onResize);
+        // gsap.ticker.remove(this.onUpdate);
+        ticker.remove(this.onUpdate);
     }
 
     // Event handlers
 
     onResize = () => {
+        const width = window.innerWidth;
+        const height = window.innerHeight;
+        const dpr = window.devicePixelRatio;
+    };
+
+    onUpdate = (time, delta, frame) => {
     };
 
     // Public methods
@@ -59,7 +70,7 @@ class Template {
 
 #### Pending Safari support
 
-* [x] [Static class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)
+* [x] [class fields](https://caniuse.com/mdn-javascript_classes_static_class_fields) (remove Babel, no more transpiling needed!)
 * [x] [WebGL 2](https://caniuse.com/webgl2)
 * [x] [Import maps](https://caniuse.com/import-maps)
 * [ ] [WebGPU](https://caniuse.com/webgpu)
