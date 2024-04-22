@@ -120,6 +120,7 @@ class Template {
 
 #### v1.3
 
+* [ ] Unreal bloom upstream updates
 * [ ] Improved reflections
 * [ ] Improved soft shadows
 * [ ] Kawase blur material
