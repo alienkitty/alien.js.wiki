@@ -2,7 +2,7 @@ Alien.js is a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93con
 
 The post-processing workflow takes a more linear approach, so instead of abstracting with an effect composer, you work directly with the render targets, making it easier to build custom effects.
 
-*Note this design pattern intentionally does not use underscores or private fields, in favour of cleaner code.*
+*Note this design pattern does not use underscores or private fields, in favour of cleaner code.*
 
 ### Class structure
 
