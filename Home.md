@@ -126,8 +126,8 @@ class Template {
 * [ ] Kawase blur material
 * [ ] Terrain examples
 * [ ] Texture projection example
+* [x] Simplified InputManager example
 * [ ] Transitioning between scenes example
-* [ ] Simplified InputManager example
 * [ ] Enter portals example
 
 #### v1.4
