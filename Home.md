@@ -120,7 +120,7 @@ class Template {
 
 #### v1.3
 
-* [ ] Draw buffers material
+* [x] Draw buffers material
 * [ ] Unreal bloom upstream updates
 * [ ] Improved reflections
 * [ ] Improved soft shadows
