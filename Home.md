@@ -130,6 +130,7 @@ class Template {
 * [x] Simplified InputManager example
 * [ ] Transitioning between scenes example
 * [ ] Enter portals example
+* [ ] Start JSDoc documentation
 
 #### v1.4
 
