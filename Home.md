@@ -123,27 +123,30 @@ class Template {
 * [x] Draw buffers material
 * [ ] Unreal bloom upstream updates
 * [ ] Improved reflections
-* [ ] Improved soft shadows
-* [ ] Kawase blur material
-* [ ] Terrain examples
-* [ ] Texture projection example
 * [x] Simplified InputManager example
-* [ ] Transitioning between scenes example
-* [ ] Enter portals example
 * [x] Start JSDoc documentation
 
 #### v1.4
 
-* [ ] Global illumination
-* [ ] 3DLUT material
-* [ ] TRAA
-* [ ] GPU picking
+* [ ] Improved reflections
+* [ ] Improved soft shadows
+* [ ] Kawase blur material
+* [ ] Transitioning between scenes example
+* [ ] Enter portals example
 
 #### v1.5
 
-* [ ] WebXR examples
+* [ ] Global illumination
+* [ ] 3DLUT material
+* [ ] GPU picking
+* [ ] Terrain examples
+* [ ] Texture projection example
 
 #### v1.6
+
+* [ ] WebXR examples
+
+#### v1.7
 
 * [ ] Documentation
 
