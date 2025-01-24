@@ -122,7 +122,7 @@ class Template {
 
 * [x] Draw buffers material
 * [ ] Unreal bloom upstream updates
-* [ ] Improved reflections
+* [x] Improved reflections
 * [x] Simplified InputManager example
 * [x] Start JSDoc documentation
 
