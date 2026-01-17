@@ -121,7 +121,7 @@ class Template {
 #### v1.3
 
 * [x] Draw buffers material
-* [ ] Unreal bloom upstream updates
+* [x] Unreal bloom upstream updates
 * [x] Improved reflections
 * [x] Simplified InputManager example
 * [x] Start JSDoc documentation
