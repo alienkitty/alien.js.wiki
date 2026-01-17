@@ -124,6 +124,7 @@ class Template {
 * [x] Unreal bloom upstream updates
 * [x] Improved reflections
 * [x] Simplified InputManager example
+* [x] Add Wobble example
 * [x] Start JSDoc documentation
 
 #### v1.4
